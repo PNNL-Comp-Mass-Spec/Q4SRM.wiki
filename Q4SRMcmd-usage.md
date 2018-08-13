@@ -15,6 +15,7 @@ Q4SRMcmd is the command-line version of Q4SRM.
 * A TSV file with compound and transition information, and values signifying whether the compound/transitions passed or failed a metric
 * An image file (default is PNG format, can also be JPEG, SVG, or PDF) showing a scatterplot of compounds with marks showing if they failed certain metrics, with axes of 'max intensity time' and 'max intensity'.
 * A PDF that includes the scatterplot mentioned above, and also showing the chromatograms of each transition in each group.
+* HeavySummary.tsv, which is a short summary file listing total heavy peptides and the number that passed the metrics for each dataset
 
 ## Syntax & Usage
 ```
