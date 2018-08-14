@@ -50,7 +50,8 @@ The second interface to the Q4SRM is through a command line. PLEASE NOTE: It is 
   * Hold down the `Shift` key, then right-click the directory (`Q4SRM` in our example) and select `Open Command Window here` (should appear near the top of the menu)
 * Enter the following command:
 ```
-Q4SRMcmd.exe -raw Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a.raw -t 500000 -m 0.5 -ec 0.5 -sn 10
+Q4SRMcmd.exe -raw Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a.raw 
+-t 500000 -m 0.5 -ec 0.5 -sn 10
 ```
 * When processing is complete, the command-line prompt will appear again.
 * Check for the output files mentioned at the beginning of the tutorial.
