@@ -5,7 +5,8 @@ Q4SRM reads the instrument method from a Thermo .RAW file, finds all transitions
 ## Downloads
 [GitHub Releases](https://github.com/PNNL-Comp-Mass-Spec/Q4SRM/releases)
 
-# Tutorial_Main_Blank
+# Tutorial
+We have written a tutorial to help guide first time users through download, installation and running the program. Please see the link below.
 * [Q4SRM tutorial](Tutorial)
 
 # Usage
