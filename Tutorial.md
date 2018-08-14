@@ -1,4 +1,4 @@
-To help ensure the proper usage of Q4SRM and also give users an initial test-drive using the tool, we have created this tutorial. It is designed to walk you through download, install and use of the program. If you have questions, please contact us through the GitHub Issues tracker.
+To help ensure the proper usage of Q4SRM and also give users an initial test-drive using the tool, we have created this tutorial. It is designed to walk you through download, install and use of the program. The tutorial describes only the most basic features; other wiki pages have more detail on various options. If you have questions, please contact us through the GitHub Issues tracker.
 
 
 ## Download and Install
