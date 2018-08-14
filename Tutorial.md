@@ -8,7 +8,7 @@ We maintain the most current release of the Q4SRM software here on GitHub. In th
 * Download the tutorial file: [Tutorial.zip](Tutorial.zip)
 * Extract/unzip the tutorial file to the same location as the Q4SRM files. When you have unzipped this tutorial file, you will see an SRM data file called Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a.raw. This data was acquired on a Thermo TSQ Vantage, with 161 peptides being monitored in both unlabeled and heavy-labeled versions, 3 transitions per compound, for a total of 966 monitored transitions.
 
-After data processing is complete following either of the following tutorial processing methods, you will see the following files in the directory where the tutorial zip file was extracted:
+After data processing is complete following the tutorial below, you will see the following files in the directory where the tutorial zip file was extracted:
 * `Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a_heavyPeaks.tsv`
 * `Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a_heavyPeaks_summary.png`
 * `Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a_heavyPeaks.pdf`
@@ -18,15 +18,17 @@ These files are also available in [Tutorial_Results.zip](Tutorial_Results.zip)
 
 [[/images/Tutorial_FolderContents.png|alt="Q4SRMui Data processing - Final folder contents"]]
 
-## Using GUI
+## Using the GUI
+
+There are two ways to operate Q4SRM. Here we describe the graphical user interface (GUI) method. Use the steps below to analyze the test file with the GUI.
 * Open the directory where the Q4SRM files were extracted
 * Double-click `Q4SRMui.exe`
 [[/images/Tutorial_Main_Blank.png|alt="Q4SRMui Data processing user interface - default"]]
 * At the top right of the displayed window, click on `Browse`
 * In the window that now appears, navigate to the directory where the tutorial file was extracted
 [[/images/Tutorial_Select_Folder.png|alt="Q4SRMui Data processing user interface - select raw file folder"]]
-* You can click `Open Folder` without selecting a file, or select `Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a.raw` and click `Open`
-* Now `Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a` will appear after a moment in the main window under `Available Datasets`. You can select it and click the `>>` button to move it to the `Datasets to Process`, or do nothing (if there are no datasets in the `Datasets to Process` box, all datasets under `Available Datasets` will be processed)
+* Select `Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a.raw` and click `Open`
+* Now `Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a` will appear after a moment in the main window under `Available Datasets`. You can select it and click the `>>` button to move it to the `Datasets to Process`
 * Set the threshold settings in the area below as follows:
   * `Compound: Minimum summed intensity` to `500000`
   * `Compound: Elution concurrence window` to `0.50`
@@ -40,7 +42,8 @@ These files are also available in [Tutorial_Results.zip](Tutorial_Results.zip)
 * Check for the output files mentioned at the beginning of the tutorial.
 
 ## Using command-line
-* NOTE: It is recommended for the purpose of this tutorial that the tutorial file be extracted to the same location as Q4SRM, so that `Q4SRMcmd.exe` and `Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a.raw` are in the same directory
+
+The second interface to the Q4SRM is through a command line. PLEASE NOTE: It is recommended for the purpose of this tutorial that the tutorial file be extracted to the same location as Q4SRM, i.e. `Q4SRMcmd.exe` and `Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a.raw` are in the same directory
 * Open a command prompt at the directory where the Q4SRM files were extracted
   * Go to the directory where the Q4SRM files were extracted, then move up one directory
     * So, if the Q4SRM files are located at `C:\Programs\Q4SRM`, you should be looking at `C:\Programs`
