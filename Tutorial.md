@@ -43,11 +43,8 @@ There are two ways to operate Q4SRM. Here we describe the graphical user interfa
 
 ## Using command-line
 
-The second interface to the Q4SRM is through a command line. PLEASE NOTE: It is recommended for the purpose of this tutorial that the tutorial file be extracted to the same location as Q4SRM, i.e. `Q4SRMcmd.exe` and `Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a.raw` are in the same directory
+The second interface to the Q4SRM is through a command line. For the purpose of this tutorial, it is assumed that you know how to open a command prompt in windows and navigate to the appropriate directory containing Q4SRM. We note that for this tutorial the data file has been extracted to the same location as Q4SRM, i.e. `Q4SRMcmd.exe` and `Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a.raw` are in the same directory
 * Open a command prompt at the directory where the Q4SRM files were extracted
-  * Go to the directory where the Q4SRM files were extracted, then move up one directory
-    * So, if the Q4SRM files are located at `C:\Programs\Q4SRM`, you should be looking at `C:\Programs`
-  * Hold down the `Shift` key, then right-click the directory (`Q4SRM` in our example) and select `Open Command Window here` (should appear near the top of the menu)
 * Enter the following command:
 ```
 Q4SRMcmd.exe -raw Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a.raw 
