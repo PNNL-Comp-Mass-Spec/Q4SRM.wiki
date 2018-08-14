@@ -14,6 +14,9 @@ After data processing is complete following either of the following tutorial pro
 * `Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a_heavyPeaks_summary.png`
 * `Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a_heavyPeaks.pdf`
 * `HeavySummary.tsv`
+
+These files are also available in [Tutorial_Results.zip](Tutorial_Results.zip)
+
 [[/images/Tutorial_FolderContents.png|alt="Q4SRMui Data processing - Final folder contents"]]
 
 ## Using GUI
