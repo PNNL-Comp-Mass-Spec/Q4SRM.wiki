@@ -9,6 +9,13 @@ Tutorial zip file contents:
 * Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a.raw
   * Thermo TSQ Vantage SRM dataset, with 161 compounds in both unlabeled and heavy-labeled versions, monitoring 3 transitions per compound, for a total of 966 monitored transitions.
 
+After data processing is complete following either of the following tutorial processing methods, you will see the following files in the directory where the tutorial zip file was extracted:
+* `Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a_heavyPeaks.tsv`
+* `Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a_heavyPeaks_summary.png`
+* `Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a_heavyPeaks.pdf`
+* `HeavySummary.tsv`
+[[/images/Tutorial_FolderContents.png|alt="Q4SRMui Data processing - Final folder contents"]]
+
 ## Using GUI
 * Open the directory where the Q4SRM files were extracted
 * Double-click `Q4SRMui.exe`
@@ -28,8 +35,17 @@ Tutorial zip file contents:
 [[/images/Tutorial_Main_Running.png|alt="Q4SRMui Data processing user interface - Running"]]
 * When processing is complete, there will be a status message at the bottom of the window saying "Finished processing datasets." for 10 seconds, and the `Process Datasets` button will no longer be grayed out.
 [[/images/Tutorial_Main_Finished.png|alt="Q4SRMui Data processing user interface - Finished"]]
-
-After processing is complete with the above settings, you will see the files `Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a_heavyPeaks.tsv`, `Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a_heavyPeaks_summary.png`, `Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a_heavyPeaks.pdf`, and `HeavySummary.tsv` in the directory where the tutorial file was extracted.
-[[/images/Tutorial_FolderContents.png|alt="Q4SRMui Data processing - Final folder contents"]]
+* Check for the output files mentioned at the beginning of the tutorial.
 
 ## Using command-line
+* NOTE: It is recommended for the purpose of this tutorial that the tutorial file be extracted to the same location as Q4SRM, so that `Q4SRMcmd.exe` and `Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a.raw` are in the same directory
+* Open a command prompt at the directory where the Q4SRM files were extracted
+  * Go to the directory where the Q4SRM files were extracted, then move up one directory
+    * So, if the Q4SRM files are located at `C:\Programs\Q4SRM`, you should be looking at `C:\Programs`
+  * Hold down the `Shift` key, then right-click the directory (`Q4SRM` in our example) and select `Open Command Window here` (should appear near the top of the menu)
+* Enter the following command:
+```
+Q4SRMcmd.exe -raw Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a.raw -t 500000 -m 0.5 -ec 0.5 -sn 10
+```
+* When processing is complete, the command-line prompt will appear again.
+* Check for the output files mentioned at the beginning of the tutorial.

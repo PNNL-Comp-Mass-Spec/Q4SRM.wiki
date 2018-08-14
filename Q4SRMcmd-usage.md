@@ -43,11 +43,11 @@ Full usage information:
 
   -ec                 Threshold (in minutes) for elution concurrence of the
                       transition peaks for the same compound; smaller is
-                      stricter. (Default: 0.1)
+                      stricter. (Default: 0.5, Min: 0)
 
   -sn                 Threshold for the Signal-to-Noise heuristic; larger is
                       stricter; value is calculated as max intensity / median
-                      intensity (Default: 10)
+                      intensity (Default: 10, Min: 1)
 
   -tpc                A TSV file with compound and threshold columns, for
                       custom thresholds for the specified compounds
