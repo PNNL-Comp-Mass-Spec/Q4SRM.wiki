@@ -22,11 +22,9 @@ These files are also available in [Tutorial_Results.zip](Tutorial_Results.zip)
 
 There are two ways to operate Q4SRM. Here we describe the graphical user interface (GUI) method. Use the steps below to analyze the test file with the GUI.
 * Open the directory where the Q4SRM files were extracted
-* Double-click `Q4SRMui.exe`
+* Double-click `Q4SRMui.exe`, which starts the program.
 [[/images/Tutorial_Main_Blank.png|alt="Q4SRMui Data processing user interface - default"]]
-* At the top right of the displayed window, click on `Browse`
-* In the window that now appears, navigate to the directory where the tutorial file was extracted
-[[/images/Tutorial_Select_Folder.png|alt="Q4SRMui Data processing user interface - select raw file folder"]]
+* First, you need to locate the .RAW files to process. The first input box at the top of the program is 'Work Folder'. Click on `Browse` and navigate to the directory where the tutorial file was extracted
 * Select `Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a.raw` and click `Open`
 * Now `Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a` will appear after a moment in the main window under `Available Datasets`. You can select it and click the `>>` button to move it to the `Datasets to Process`
 * Set the threshold settings in the area below as follows:
