@@ -52,3 +52,5 @@ Q4SRMcmd.exe -raw Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a.raw
 ```
 * When processing is complete, the command-line prompt will appear again.
 * Check for the output files mentioned at the beginning of the tutorial.
+
+For more detailed information about the command line options, please read the wiki page for .
