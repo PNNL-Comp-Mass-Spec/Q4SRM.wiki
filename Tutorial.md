@@ -1,9 +1,12 @@
-To help ensure the proper usage of Q4SRM and also give users an initial test-drive using the tool, we have created this tutorial.
+To help ensure the proper usage of Q4SRM and also give users an initial test-drive using the tool, we have created this tutorial. It is designed to walk you through download, install and use of the program. If you have questions, please contact us through the GitHub Issues tracker.
 
+
+## Download and Install
+We maintain the most current release of the Q4SRM software here on GitHub. In this tutorial we will be getting both the software tool and also a data file for demonstration. Both of these can be found at the link below. Please do the following:
 * Download the current release of Q4SRM from the releases page: [GitHub Releases](https://github.com/PNNL-Comp-Mass-Spec/Q4SRM/releases/latest)
-* Extract the .zip file to the desired location
+* Extract/unzip the .zip file to the desired location
 * Download the tutorial file: [Tutorial.zip](Tutorial.zip)
-* Extract the tutorial file to the location of the Q4SRM files
+* Extract/unzip the tutorial file to the same location as the Q4SRM files
 
 Tutorial zip file contents:
 * Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a.raw
