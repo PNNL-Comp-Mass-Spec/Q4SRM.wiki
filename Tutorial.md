@@ -2,7 +2,7 @@ To help ensure the proper usage of Q4SRM and also give users an initial test-dri
 
 
 ## Download and Install
-We maintain the most current release of the Q4SRM software here on GitHub. In this tutorial we will be getting both the software tool and also a data file for demonstration. Both of these can be found at the link below. Please do the following:
+We maintain the most current release of the Q4SRM software here on GitHub. In this tutorial we will be getting both the software tool and also a data file for demonstration. Both of these can be found at the links below. Please do the following:
 * Download the current release of Q4SRM from the releases page: [GitHub Releases](https://github.com/PNNL-Comp-Mass-Spec/Q4SRM/releases/latest)
 * Extract/unzip the .zip file to the desired location
 * Download the tutorial file: [Tutorial.zip](Tutorial.zip)
