@@ -8,7 +8,7 @@ We maintain the most current release of the Q4SRM software here on GitHub. In th
 * Download the tutorial file: [Tutorial.zip](Tutorial.zip)
 * Extract/unzip the tutorial file to the same location as the Q4SRM files. When you have unzipped this tutorial file, you will see an SRM data file called Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a.raw. This data was acquired on a Thermo TSQ Vantage, with 161 peptides being monitored in both unlabeled and heavy-labeled versions, 3 transitions per compound, for a total of 966 monitored transitions.
 
-After data processing is complete following the tutorial below, you will see the following files in the directory where the tutorial zip file was extracted:
+After data processing is complete following the tutorial below, you should see these files in the directory where the tutorial zip file was extracted:
 * `Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a_heavyPeaks.tsv`
 * `Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a_heavyPeaks_summary.png`
 * `Rush2_p14RR_62_26Oct17_Smeagol-WRUSHCol3_75x20a_heavyPeaks.pdf`
