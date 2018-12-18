@@ -5,6 +5,7 @@ Q4SRMui is the graphical user interface version of Q4SRM.
   * 64-bit OS: Thermo .RAW files are read using Thermo's RawFileReader library, more information available at [Planet Orbitrap](http://planetorbitrap.com/rawfilereader)
     * A license document for use of this library is included in the source code folder 'Lib', and also will be included in the binary download/installer packages.
   * 32-bit OS: Thermo .RAW files are read using Thermo's MSFileReader library, which must be previously installed
+  * **NOTE: Currently does not support mzML chromatograms; if creating the mzML file with ProteoWizard/msconvert, specify the '--srmAsSpectra' option**
 * If reading mzML file(s): a CSV/TSV file with the following columns:
   * 'Compound Name': Name of the compound, also used to determine heavy compounds by finding "heavy" or "hvy" in the compound name
   * 'Precursor (m/z)': Precursor m/z
